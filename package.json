@@ -1,0 +1,21 @@
+{
+  "name": "capital-adventures",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A joke game about a product manager and venture capitalist who is not very good at either",
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@fontsource/patrick-hand": "^5.3.1",
+    "madness-engine": "github:h1ddenpr0cess20/madness-engine#4cb67fd9d222fef0ddafdd46765b238c0af12b32"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}
